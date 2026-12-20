@@ -1,0 +1,262 @@
+<!doctype html><html lang="he" dir="rtl"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>YASO — יאסו הובלות | מהצפון לכל הארץ</title>
+<style>
+*{box-sizing:border-box}body,h1,h2,p{margin:0}body{background:#090d12;color:#faf9f5;font:18px Arial,sans-serif}button,input,select,a{font:inherit;color:inherit}button,a{border:0;cursor:pointer;background:none;text-decoration:none;font-weight:700;padding:0}button:hover,a:hover{color:#ff8644}button:focus-visible,a:focus-visible{outline:2px solid #ff6c2f;outline-offset:4px}
+main{height:410vh;position:relative}#stage{height:100svh;position:sticky;top:0;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse 48% 55% at 25% 55%,#38404a 0%,#151b21 58%,transparent 95%),#090d12}
+#stage:before{content:'';position:absolute;z-index:-3;inset:62% 0 0;background:linear-gradient(#161a1f00,#30323a90 25%,#0a0e13e0 72%,#090d12)}#stage:after{position:absolute;content:'';inset:0;z-index:-2;background:radial-gradient(ellipse at 9% 57%,#ff8c4435,transparent 29%);pointer-events:none}
+header,nav,.word,.call,.foot,.pill,.switch,.actions,.badge,aside,.buttons{display:flex;align-items:center}header,.foot{position:absolute;left:5%;right:5%;height:11svh;min-height:70px;justify-content:space-between;z-index:6}header{border-bottom:1px solid #ffffff29;top:0}.word{gap:1vw;font-size:clamp(15px,1.2vw,30px)}.word svg{width:10vw;min-width:115px;height:auto}.word span{border-right:1px solid #ffffff4a;padding-right:1vw}nav{gap:3vw;font-size:clamp(16px,1.15vw,30px)}.call{gap:12px;direction:ltr;font-size:clamp(17px,1.26vw,30px);letter-spacing:.02em}.call svg{width:1.2em;color:#ff702f}
+#model,#fallback,.ghost{position:absolute;pointer-events:none}#model{inset:0;width:100%;height:100%;z-index:1}#fallback{width:62%;height:68%;top:16%;left:0;object-fit:cover;mask-image:linear-gradient(90deg,black 76%,transparent);z-index:0}.ghost{direction:ltr;left:4%;top:14%;font:1000 italic 17vw/.9 Arial;letter-spacing:-.09em;color:transparent;-webkit-text-stroke:1px #becad32e;z-index:-1;user-select:none}.panel{position:absolute;top:48%;transform:translateY(-50%);right:5vw;width:30vw;z-index:3;transition:opacity .32s,translate .42s;opacity:0;translate:0 15px;pointer-events:none;visibility:hidden}.panel.live{opacity:1;translate:none;pointer-events:auto;visibility:visible}.badge{gap:12px;font-size:clamp(11px,.9vw,24px);font-weight:700;letter-spacing:.17em;color:#e7e5e1}.badge:before{content:'';width:34px;height:3px;background:#ff6323}h1,h2{font-weight:700;letter-spacing:-.045em;font-size:min(5.8vw,10vh);line-height:1;margin:1.5vw 0}em{display:block;color:#ff742e;font-style:normal}p{font-size:clamp(17px,1.35vw,34px);color:#c3c8ce;line-height:1.55;max-width:23em}.pill{padding:1.08em 1.5em;gap:1.4em;background:#ff6d2a;color:#101113;border-radius:6px;width:fit-content;transition:.3s}.pill:hover{background:#ff9c6a;color:#101113;transform:translateY(-3px)}.pill:after{content:'↖';font-size:1.16em}.actions{margin-top:2vw;gap:1.7vw;font-size:clamp(16px,1.15vw,30px)}.switch{gap:5px;margin-top:1.5vw}.switch button{border:1px solid #ffffff42;border-radius:40px;padding:.59em .9em;font-size:clamp(14px,1vw,26px)}.switch .chosen{background:#eee;color:#16181c}.foot{bottom:1.5%;border-top:1px solid #ffffff27;height:10svh}.foot .step{font-size:clamp(16px,1.1vw,30px)}.step b{display:inline-block;direction:ltr;color:#ff722c;padding-left:.75em}.buttons{gap:8px}.buttons button{width:clamp(36px,3vw,68px);height:clamp(36px,3vw,68px);border-radius:50%;border:1px solid #ffffff6b;font-size:clamp(18px,1.6vw,36px)}.buttons button:disabled{opacity:.3;cursor:default}.next{font-size:clamp(15px,1vw,26px)}.next span{display:inline-block;animation:down 1.6s infinite;color:#f87937;margin-right:.75em}@keyframes down{50%{transform:translateY(5px)}}.track{position:absolute;top:-1px;height:2px;background:#ff652c;right:0;width:25%}#detail{position:absolute;bottom:15%;left:5%;direction:ltr;letter-spacing:.17em;color:#bac1ca;font:bold clamp(10px,.78vw,21px) Arial;z-index:4}.map{direction:ltr;display:none;position:absolute;inset:15% auto auto 2%;width:54%;height:28%;opacity:.98;z-index:2;overflow:visible}.last .map{display:block}.map path{stroke-dasharray:10 8;animation:road 1s linear infinite}@keyframes road{to{stroke-dashoffset:36}}.map text{paint-order:stroke;stroke:#11181f;stroke-width:4px;font:700 22px Arial;fill:white;letter-spacing:0}.map circle{fill:#ff773d;stroke:#ffc286;stroke-width:3}
+aside{gap:4vw;justify-content:space-between;padding:6vw 5%;background:#f7f5ef;color:#121720}aside h2{font-size:4.5vw}aside p{color:#42464b}aside .actions{flex-shrink:0}.note{padding:18px 5%;font-size:14px;color:#bac1ca}dialog{width:min(94vw,440px);border:0;border-radius:18px;padding:25px;color:#111b23}dialog::backdrop{background:#090e16c9;backdrop-filter:blur(6px)}dialog input,select,dialog button.primary{display:block;font:inherit;width:100%;border:1px solid #a4a9af;border-radius:8px;margin:6px 0 14px;padding:10px;background:white}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}.top h2{font-size:26px;margin:0}.top button{font-size:28px}dialog button.primary{background:#14202b;color:white;font-weight:700}
+@media(max-width:990px){nav{display:none}.panel{width:33vw;right:3vw}.actions{gap:12px}.pill{padding:.9em 1em;gap:12px}.switch button{padding:.55em .65em}}
+@media(max-width:760px),(max-aspect-ratio:1/1){main{height:390svh}header{min-height:0;height:9svh}.word{gap:6px}.word span{font-size:13px;padding-right:6px}.word svg{min-width:84px;width:23vw}.call{font-size:14px;gap:5px}#stage{background:radial-gradient(ellipse 85% 35% at 38% 71%,#404852,#141a20 61%,transparent),#090d12}.panel{right:6%;top:12%;width:88%;transform:none}.badge{font-size:10px;gap:8px}h1,h2{font-size:clamp(34px,min(12vw,6.6svh),64px);margin:1.45svh 0;line-height:1}.actions{margin-top:1.6svh;gap:20px;font-size:15px}p{font-size:clamp(15px,2svh,19px);line-height:1.38;max-width:26em}.pill{padding:.75em 1.2em}.switch{margin-top:1.1svh}.ghost{top:50%;left:5%;font-size:31vw}#model{top:45%;height:43%;width:100%}#fallback{width:100%;height:38%;top:49%;mask-image:linear-gradient(0deg,transparent,black 14%,black 80%,transparent)}.foot{height:8svh;min-height:0;bottom:1%}.foot .step,.next{font-size:13px}.buttons button{width:31px;height:31px}.buttons{gap:4px}#detail{font-size:9px;bottom:11.8%}.map{width:86%;left:7%;top:44%;height:14%}.map text{font-size:29px}aside{display:block;padding:42px 6%}aside h2{font-size:34px}aside .actions{margin-top:24px}.note{font-size:12px}.switch button{font-size:14px}.panel:nth-of-type(3) h2{font-size:min(9vw,5svh)}.panel:nth-of-type(3) em{display:inline;margin-right:.25em}}
+@media(max-height:690px) and (max-width:760px){.panel{top:11%}h1,h2{font-size:32px;margin:7px 0}.badge{display:none}.panel p{font-size:14px}.actions{margin-top:9px}.switch button{padding:6px 10px}.pill{padding:9px 14px}.map{top:43%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<body><main><div id="stage">
+<header><div class="word"><svg xmlns="http://www.w3.org/2000/svg" width="760" height="192" viewBox="0 0 190 48" aria-label="YASO" role="img" fill="#ffffff"><path fill="#ff732b" d="M22 0 43 11 22 22 1 11ZM0 15 19 25V48L0 37ZM25 25 44 15V37L25 48Z"/><g transform="translate(59,9) skewX(-13)" fill-rule="evenodd"><path d="M0 0h11l6 10L24 0h12L21 19v11h-10V19ZM28 30 40 0h15l11 30H55l-1.7-5H40l-2 5ZM42 18h9L47 6Z M99 0H78Q68 0 68 10Q68 18 76 18H87Q91 18 89 22H68V30H89Q100 30 100 20Q100 12 91 12H81Q77 12 79 8H99ZM116 0H125Q136 0 136 11V19Q136 30 125 30H115Q103 30 103 19V11Q103 0 116 0ZM118 8Q113 8 113 13V17Q113 22 118 22H121Q126 22 126 17V13Q126 8 121 8Z"/></g></svg><span>יאסו הובלות</span></div><nav><button data-jump="0">בית</button><button data-jump="1">המשאית</button><button data-jump="2">מה מובילים</button><button data-jump="3">קווי חלוקה</button></nav><a class="call" href="tel:0544240049"><svg fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path d="M3 4Q4 2 8 3L10 8 7 10Q9 15 14 17L16 14 21 16Q22 22 17 21 4 18 3 4Z"/></svg>054-424-0049</a></header>
+<div class="ghost" aria-hidden="true">YASO</div><img id="fallback" src="city2.jpg" alt="איסוזו עם ארגז ממותג יאסו"><canvas id="model" aria-label="הדמיית משאית איסוזו של יאסו הובלות"></canvas>
+<section class="panel live"><div class="badge">YASO TRANSPORT</div><h1>מהצפון.<em>לכל הארץ.</em></h1><p>הובלות דירות, משרדים ומשטחים.<br>מהאיסוף ועד הפריקה, יש לכם כתובת אחת. נתי יאסו.</p><div class="actions"><button class="pill" data-quote>לקבלת הצעה</button><a href="https://wa.me/972544240049">וואטסאפ ↖</a></div></section>
+<section class="panel"><div class="badge">ISUZU  /  N SERIES</div><h2>גם כשאין<em>מלגזה.</em></h2><p>ארגז באורך כ־6 מטרים, רמפה הידראולית ועגלה חשמלית לפריקת משטחים ישירות ביעד.</p><div class="actions"><button class="pill" data-jump="2">לפתיחת הארגז</button></div></section>
+<section class="panel"><div class="badge">ON BOARD</div><h2>מה<em>מובילים?</em></h2><p id="loadText">בחרו סוג הובלה כדי לראות את המטען בארגז.</p><div class="switch"><button class="chosen">משטחים</button><button>דירה</button><button>משרד</button></div><div class="actions"><button data-quote class="pill">הצעה למשטחים</button></div></section>
+<section class="panel"><div class="badge">DISTRIBUTION</div><h2>איסוף אחד.<em>כמה תחנות?</em></h2><p>קווי חלוקה מהצפון לעסקים בכל הארץ. מתכננים את סדר העצירות לפי זמני הקבלה בכל יעד.</p><div class="actions"><button class="pill" data-quote>לתכנון קו</button></div></section>
+<svg class="map" viewBox="0 0 700 245"><path d="M625 130 Q510 2 375 77 T75 130" fill="none" stroke="#ff9b64" stroke-width="3"/><circle cx="625" cy="130" r="7"/><circle cx="375" cy="77" r="7"/><circle cx="75" cy="130" r="7"/><g text-anchor="middle"><text x="625" y="105">טבריה</text><text x="375" y="50">חיפה</text><text x="75" y="105">תל אביב</text></g></svg>
+<div id="detail">ISUZU &nbsp; / &nbsp; N SERIES</div><div class="foot"><div class="track"></div><div class="step"><b>01 / 04</b><span>יוצאים לדרך</span></div><button class="next">גללו להמשך <span>↓</span></button><div class="buttons" dir="ltr"><button aria-label="שלב קודם">↑</button><button aria-label="שלב הבא">↓</button></div></div>
+</div></main><aside id="contact"><div><h2>מדברים ישירות עם נתי.</h2><p>שלחו מאיפה, לאן ומה מובילים. נבדוק יחד את הגישה, הציוד והתאריך לפני הצעת המחיר.</p></div><div class="actions"><button data-quote class="pill">בקשה להצעת מחיר</button><a href="tel:0544240049">054-424-0049</a></div></aside><div class="note">יאסו הובלות · טבריה &nbsp; | &nbsp; דמו עיצובי · המשאית, המטענים והמסלול להמחשה</div>
+<dialog id="request"><div class="top"><h2>בקשת הצעת מחיר</h2><button aria-label="סגירה" data-close>×</button></div><form><label>שירות<select id="kind"><option>הובלת דירה</option><option>העברת משרד</option><option>הובלת משטחים</option><option>קו חלוקה</option></select></label><label>מוצא<input required name="from" placeholder="יישוב האיסוף"></label><label>יעד<input required name="to" placeholder="יישוב או אזורי חלוקה"></label><label><span id="fields">מספר חדרים, קומה ומעלית</span><input required name="info"></label><label>תאריך משוער<input name="date" type="date"></label><button class="primary">פתיחת טיוטה בוואטסאפ</button><small>רק לחיצה על שליחה בוואטסאפ תעביר את הפרטים לנתי.</small></form></dialog>
+<script>function engine(){
+const canvas=document.querySelector('#model'),g=canvas.getContext('webgl',{alpha:true,antialias:true,premultipliedAlpha:true,preserveDrawingBuffer:true})
+if(!g)throw Error('WebGL unavailable')
+const program=g.createProgram()
+function shader(type,src){const s=g.createShader(type);g.shaderSource(s,src);g.compileShader(s);if(!g.getShaderParameter(s,g.COMPILE_STATUS))throw Error(g.getShaderInfoLog(s));g.attachShader(program,s)}
+shader(g.VERTEX_SHADER,`
+attribute vec3 pos,norm,albedo;
+attribute vec2 uv;
+attribute float mat;
+uniform vec4 orbit;
+uniform vec4 lens;
+uniform vec2 off;
+varying vec3 N,C,V,P;
+varying vec2 tex;
+varying float m;
+vec3 rot(vec3 v){
+vec3 u=vec3(v.x*orbit.x+v.z*orbit.y,v.y,-v.x*orbit.y+v.z*orbit.x);
+return vec3(u.x,u.y*orbit.z-u.z*orbit.w,u.z*orbit.z+u.y*orbit.w);}
+void main(){
+vec3 p=rot(pos-vec3(lens.z,lens.w,0.));float d=15.-p.z;
+gl_Position=vec4(p.xy*lens.xy+off*d,d*1.05-3.,d);
+N=rot(norm);C=albedo;P=pos;V=vec3(0.,0.,15.)-p;tex=uv;m=mat;
+}`)
+shader(g.FRAGMENT_SHADER,`
+precision highp float;
+varying vec3 N,C,V,P;
+varying vec2 tex;
+varying float m;
+uniform sampler2D label;
+uniform float power;
+float sq(float a){return a*a;}
+void main(){
+if(m>9.5){vec2 q=(tex-.5)*2.;float a=exp(-9.*dot(q,q))*.55+.2*exp(-abs(q.y)*60.-abs(q.x)*3.);gl_FragColor=vec4(1.,.82,.56,a);return;}if(m>8.5){vec2 t=abs(tex*2.-1.);float o=length(max(t-vec2(.62,.18),0.)*vec2(3.,1.25));gl_FragColor=vec4(0.,0.,0.,.86*exp(-4.*o*o));return;}
+vec3 n=normalize(N),v=normalize(V),r=reflect(-v,n);
+vec3 base=C;
+if(m>3.5&&m<4.5)base=texture2D(label,tex).rgb;
+float f=pow(1.-abs(dot(n,v)),3.);
+float top=dot(n,normalize(vec3(-.45,.85,.62)));
+float rim=max(0.,dot(n,normalize(vec3(.8,.25,-.8))));
+float diff=.40+.66*max(top,0.)+.21*max(n.y,0.);
+vec3 light=vec3(.94,.97,1.)*diff+vec3(1.,.53,.21)*rim*.74;
+float strip=exp(-sq((r.y-.29+.19*r.x)*14.))+.5*exp(-sq((r.y-.48)*35.));
+float refl=.08+.52*smoothstep(-.2,.25,r.y)+strip*.67+.25*f;
+vec3 col=base*light;
+if(m<.5)col+=vec3(.08)*refl;
+else if(m<1.5)col=base*light+vec3(.29,.34,.39)*refl+base*.16+vec3(.3)*f;
+else if(m<2.5)col=vec3(.024,.048,.075)+vec3(.24,.32,.40)*(.18+smoothstep(-.42,.51,r.y)*.53+strip*.47)+vec3(.11,.12,.15)*smoothstep(.1,.85,abs(r.x))+vec3(.15,.19,.22)*smoothstep(1.4,2.8,P.y)+vec3(.17,.16,.13)*exp(-sq((P.y+.17*P.z-.12*P.x-2.68)*15.))+vec3(.23)*f;
+else if(m<3.5)col=base*(.35+refl*.95)+vec3(.23)*strip;
+else if(m<4.5)col=base*(.91+.13*(P.y-2.3)-.05*P.x)+vec3(.03)*refl;
+else if(m<5.5)col=base*(.35+.89*power);
+else if(m<6.5)col=base*light*(.42+.5*smoothstep(1.,4.,P.x));
+else col=base;
+if(m<3.5)col*=.7+.30*smoothstep(.0,.8,P.y);
+gl_FragColor=vec4(col,1.);
+}`)
+g.linkProgram(program);if(!g.getProgramParameter(program,g.LINK_STATUS))throw Error(g.getProgramInfoLog(program));g.useProgram(program)
+const un=n=>g.getUniformLocation(program,n),buffer=g.createBuffer();g.bindBuffer(g.ARRAY_BUFFER,buffer)
+function connect(buf){g.bindBuffer(g.ARRAY_BUFFER,buf);let offset=0
+for(let [name,size] of Object.entries({pos:3,norm:3,albedo:3,uv:2,mat:1})){let a=g.getAttribLocation(program,name);g.enableVertexAttribArray(a);g.vertexAttribPointer(a,size,g.FLOAT,false,48,offset*4);offset+=size}}
+const l=document.createElement('canvas');l.width=4096;l.height=2048;const c=l.getContext('2d')
+let grad=c.createLinearGradient(0,0,0,2048);grad.addColorStop(0,'#fbf9f4');grad.addColorStop(.6,'#e2e1dc');grad.addColorStop(1,'#b7b9b9');c.fillStyle=grad;c.fillRect(0,0,4096,2048)
+c.save();c.transform(1,0,-.31,1,570,0);c.fillStyle='#ff5317';c.fillRect(3110,-10,455,2100);c.fillStyle='#15191e';c.fillRect(3620,-10,130,2100);c.restore()
+c.save();c.translate(285,545);c.scale(14.6,15.3);c.fillStyle='#ff5116';c.fill(new Path2D('M22 0 43 11 22 22 1 11ZM0 15 19 25V48L0 37ZM25 25 44 15V37L25 48Z'));c.translate(59,9);c.transform(1,0,-.23,1,0,0);c.fillStyle='#10141a';c.fill(new Path2D('M0 0h11l6 10L24 0h12L21 19v11h-10V19ZM28 30 40 0h15l11 30H55l-1.7-5H40l-2 5ZM42 18h9L47 6Z M99 0H78Q68 0 68 10Q68 18 76 18H87Q91 18 89 22H68V30H89Q100 30 100 20Q100 12 91 12H81Q77 12 79 8H99ZM116 0H125Q136 0 136 11V19Q136 30 125 30H115Q103 30 103 19V11Q103 0 116 0ZM118 8Q113 8 113 13V17Q113 22 118 22H121Q126 22 126 17V13Q126 8 121 8Z'),'evenodd');c.restore()
+c.fillStyle='#1b1d22';c.font='bold 128px Arial';c.fillText('T R A N S P O R T',1120,1530,1150);c.textAlign='right';c.font='bold 156px Arial';c.fillText('יאסו הובלות',3050,1530);c.textAlign='left'
+c.fillStyle='#15191e';c.fillRect(0,1770,4096,278);c.fillStyle='#f3f4f6';c.font='900 265px Arial';c.fillText('ISUZU',10,2010,870);c.font='bold 154px Arial';c.fillText('N P R',1200,1980);c.fillText('YASO',1850,1980)
+const texture=g.createTexture();g.bindTexture(g.TEXTURE_2D,texture);g.texImage2D(g.TEXTURE_2D,0,g.RGBA,g.RGBA,g.UNSIGNED_BYTE,l);g.generateMipmap(g.TEXTURE_2D);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.LINEAR_MIPMAP_LINEAR)
+let verts=[],colors={};const PI=Math.PI,sin=Math.sin,cos=Math.cos,cl=x=>Math.max(0,Math.min(1,x)),ease=x=>cl(x)**2*(3-2*cl(x))
+function color(hex){return colors[hex]??(colors[hex]=[16,8,0].map(k=>((hex>>k)&255)/255))}
+function face(a,b,d,e,n,col,m=0,u0=0,v0=0,u1=1,v1=1){let h=color(col);function add(p,u,v){verts.push(...p,...n,...h,u,v,m)}add(a,u0,v0);add(b,u1,v0);add(d,u1,v1);add(a,u0,v0);add(d,u1,v1);add(e,u0,v1)}
+function box(x,y,z,w,h,t,col,m=0){
+let a=x-w/2,b=x+w/2,k=y-h/2,j=y+h/2,r=z-t/2,s=z+t/2
+face([a,j,s],[b,j,s],[b,k,s],[a,k,s],[0,0,1],col,m)
+face([b,j,r],[a,j,r],[a,k,r],[b,k,r],[0,0,-1],col,m)
+face([a,j,r],[a,j,s],[a,k,s],[a,k,r],[-1,0,0],col,m)
+face([b,j,s],[b,j,r],[b,k,r],[b,k,s],[1,0,0],col,m)
+face([a,j,r],[b,j,r],[b,j,s],[a,j,s],[0,1,0],col,m)
+face([a,k,r],[b,k,r],[b,k,s],[a,k,s],[0,-1,0],col,m)}
+const black=0x101114,tire=0x17181a,steel=0x919aa2,white=0xe7e7e5,red=0xea3317,orange=0xff7410
+function disk(x,y,z,r,d,col,m=0,num=36){
+for(let i=0;i<num;i++){let a=i*2*PI/num,b=(i+1)*2*PI/num,X=x+cos(a)*r,Y=y+sin(a)*r,I=x+cos(b)*r,J=y+sin(b)*r
+face([X,Y,z-d/2],[I,J,z-d/2],[I,J,z+d/2],[X,Y,z+d/2],[cos((a+b)/2),sin((a+b)/2),0],col,m)
+for(let s of [-1,1]){let Z=z+s*d/2;face([x,y,Z],[X,Y,Z],[I,J,Z],[x,y,Z],[0,0,s],col,m)}}}
+function wheel(x,s){
+const y=.46,z=.93*s
+disk(x,y,z,.46,.31,tire,0,64)
+for(let [r,h,col,m] of [[.435,1.09,0x292a2e,0],[.414,1.094,0x17191c,0],[.32,1.1,0x252527,0],[.288,1.11,steel,3],[.26,1.12,0x434950,3],[.232,1.13,0xa3aab0,3],[.112,1.145,steel,3],[.08,1.16,0x404448,3]])disk(x,y,s*h,r,.012,col,m,40)
+for(let i=0;i<8;i++){let a=i*PI/4;disk(x+.185*cos(a),y+.185*sin(a),1.142*s,.034,.014,black,0,12);disk(x+.092*cos(a),y+.092*sin(a),1.162*s,.014,.021,white,3,8)}
+for(let i=0;i<27;i++){let a=i*PI/27,b=(i+1)*PI/27
+face([x+.5*cos(a),y+.5*sin(a),1.14*s],[x+.5*cos(b),y+.5*sin(b),1.14*s],[x+.565*cos(b),y+.565*sin(b),1.14*s],[x+.565*cos(a),y+.565*sin(a),1.14*s],[0,0,s],black)
+face([x+.55*cos(a),y+.55*sin(a),1.14*s],[x+.55*cos(b),y+.55*sin(b),1.14*s],[x+.55*cos(b),y+.55*sin(b),.74*s],[x+.55*cos(a),y+.55*sin(a),.74*s],[cos(a),sin(a),0],black)}
+}
+function cab(){
+box(-3.03,1.26,0,1.86,.76,2.08,white,1)
+box(-3.04,1.98,0,1.7,.8,2.02,black)
+box(-2.25,2.04,0,.32,1.02,2.12,white,1)
+box(-2.98,2.49,0,1.72,.14,2.14,white,1)
+box(-2.93,2.58,0,1.57,.065,2,white,1)
+face([-3.82,2.45,-1.04],[-3.82,2.45,1.04],[-4,1.54,1.04],[-4,1.54,-1.04],[-1,.198,0],black)
+face([-3.84,2.388,-.995],[-3.84,2.388,.995],[-4.001,1.61,.995],[-4.001,1.61,-.995],[-1,.19,0],black,2)
+box(-3.99,1.265,0,.09,.55,2.05,white,1)
+box(-4.05,1.16,0,.06,.48,1.39,black)
+for(let i=0;i<4;i++)box(-4.09,.974+.082*i,0,.045,.022,1.41,i==3?white:steel,3)
+face([-4.12,1.446,-.346],[-4.12,1.446,.346],[-4.12,1.253,.346],[-4.12,1.253,-.346],[-1,0,0],0,4,0,.868,.22,.998)
+box(-3.98,.67,0,.27,.47,2.15,white,1)
+box(-4.125,.645,0,.03,.195,1.22,black)
+box(-4.145,.673,0,.02,.13,.46,0xf9b333,7)
+box(-4.16,.66,0,.02,.086,.34,0x181920)
+box(-4.139,.44,0,.03,.055,2.1,black)
+for(let s of [-1,1]){
+let z=s*1.067
+face([-3.83,2.43,z],[-2.34,2.43,z],[-2.34,1.59,z],[-4,1.42,z],[0,0,s],black)
+face([-3.765,2.357,z*1.005],[-2.425,2.357,z*1.005],[-2.425,1.65,z*1.005],[-3.912,1.49,z*1.005],[0,0,s],black,2)
+face([-3.84,2.46,z],[-3.77,2.46,z],[-3.94,1.5,z],[-4.016,1.47,z],[0,0,s],white,1)
+box(-3.605,2.28,s*1.23,.04,.045,.47,black)
+box(-3.61,1.97,s*1.42,.033,.72,.033,black)
+box(-3.59,2.045,s*1.425,.165,.366,.206,black,1)
+box(-3.59,1.788,s*1.425,.17,.12,.207,black,1)
+box(-2.415,1.25,s*1.051,.012,.704,.012,0x454953)
+box(-2.56,1.49,s*1.07,.17,.057,.05,black)
+box(-3.77,.88,s*.96,.44,.32,.21,white,1)
+box(-3.75,.519,s*.92,.42,.11,.34,black)
+box(-3.75,.573,s*1.03,.4,.04,.16,steel,3)
+box(-4.063,1.21,s*.865,.092,.55,.337,0x313339,3)
+box(-4.117,1.27,s*.865,.035,.34,.273,0xd6ddf3,3)
+box(-4.14,1.27,s*.865,.024,.156,.22,0xffedd1,5)
+box(-4.132,1.034,s*.865,.018,.06,.28,orange,5)
+box(-4.13,.61,s*.89,.03,.148,.24,0x343637)
+box(-4.153,.61,s*.89,.02,.083,.15,0xe3ecff,5)
+box(-3.942,1.221,s*1.054,.128,.07,.02,orange,5)
+box(-3.46,2.627,s*.84,.11,.044,.13,orange,5)
+box(-4.02,1.596,s*.49,.016,.022,.796,black)
+face([-3.82,1.394,s*1.053],[-3.52,1.394,s*1.053],[-3.52,1.28,s*1.053],[-3.82,1.28,s*1.053],[0,0,s],0,4,.286,.88,.407,.99)
+}
+}
+function truck(){
+box(.19,.797,0,7.85,.31,1.5,black);box(1,1.005,0,6.05,.18,2.31,0x282b2f)
+cab()
+for(let s of [-1,1]){
+wheel(-3.03,s);wheel(2.235,s)
+box(2.76,.52,.95*s,.042,.8,.35,black)
+box(-.08,.62,.785*s,2.6,.45,.5,0x303234,1)
+for(let y of [.39,.61])box(-.26,y,1.11*s,3.29,.087,.06,steel,3)
+for(let x of [-1.59,1.01])box(x,.628,1.074*s,.065,.58,.06,steel,3)
+box(1,2.297,s*1.161,6,.23e1,.04,0xacaeb0)
+face([-2,3.44,s*1.19],[4,3.44,s*1.19],[4,1.14,s*1.19],[-2,1.14,s*1.19],[0,0,s],0,4,0,0,1,.859)
+for(let y of [1.115,3.455])box(1,y,s*1.179,6.112,.081,.086,steel,3)
+for(let x of [-2.012,4.012])box(x,2.29,s*1.176,.083,2.39,.084,steel,3)
+for(let i=0;i<16;i++)box(-1.87+i*.382,1.115,s*1.227,.013,.015,.008,black)
+for(let x of [-1.88,.124,2.11,3.91])box(x,1.015,s*1.175,.107,.05,.041,orange,5)
+for(let x of [-1.949,3.94])box(x,3.423,s*1.222,.129,.054,.031,orange,5)
+for(let y of [1.43,2.46,3.12])box(1,y,s*1.12,5.99,.056,.036,steel,3)
+box(3.985,.851,s*.873,.22,.164,.52,black)
+box(4.103,.857,s*.873,.022,.098,.45,red,5)
+}
+box(-2,2.29,0,.06,2.39,2.34,white,1);box(1,3.46,0,6.1,.07,2.4,steel,3);box(1,1.105,0,6.08,.07,2.37,0x5d4d41)
+box(4,.42,0,.132,.09,2.27,steel,3);box(4.07,3.427,0,.06,.145,2.43,steel,3)
+for(let s of [-1,1])box(4.042,2.28,s*1.157,.105,2.39,.11,steel,3)
+}
+truck()
+const fixed=new Float32Array(verts);verts=[];const staticBuf=g.createBuffer();connect(staticBuf);g.bufferData(g.ARRAY_BUFFER,fixed,g.STATIC_DRAW);connect(buffer)
+function cargo(type){
+if(type===0){
+for(let x of [1.45,2.91])for(let s of [-1,1]){
+let z=s*.515
+for(let a of [-.47,0,.47])box(x+a,1.219,z,.114,.148,.94,0xba8a54,6)
+for(let a=-2;a<=2;a++)box(x+a*.236,1.315,z,.197,.06,.94,0xe8bd7d,6)
+for(let i=0;i<3;i++)for(let a of [-.289,.289])for(let b of [-.236,.236]){box(x+a,1.58+i*.488,z+b,.574,.47,.465,0xe0ad72,6);box(x+a+.288,1.625+i*.488,z+b,.007,.09,.212,0xeeeae0,6)}
+for(let b of [-.28,.28])box(x+.59,2.094,z+b,.016,1.485,.033,0x21232a)
+}}
+else if(type===1){
+for(let z of [-.72,0,.72]){box(2.93,1.5,z,1.34,.61,.7,0xb7a594,6);box(2.42,2.04,z,.34,.55,.7,0xcabaaa,6);box(3.085,1.91,z,.94,.2,.68,0xe2d2c3,6)}
+for(let s of [-1,1])box(2.958,1.879,.976*s,1.33,.492,.216,0x544e49,6)
+for(let i=0;i<3;i++)box(1.54,1.497+i*.65,0,1.17,.63,2,0xb99267,6)
+}else{
+for(let z of [-.75,0,.75]){box(2.72,2.113,z,1.1,1.88,.71,0x9eabc1,6);for(let j=0;j<4;j++){box(3.29,1.433+j*.44,z,.03,.407,.657,0xc1cbd8,6);box(3.32,1.549+j*.44,z,.056,.038,.21,black)}}}
+}
+function lift(p){
+if(p>2)p=2-1.6*ease((p-2)/.63);let open=ease((p-.75)/.6),fold=ease((p-1.05)/.58),down=ease((p-1.57)/.425)
+for(let i=0;i<14;i++){let y=1.17+i*.154+2.22*open;if(y<3.355)box(4.074,y,0,.076,.148,2.2,steel,3)}
+let Y=1.12-down*1.044,a=fold*PI/2
+function plate(u,v,w,t,col,z=0){let X=4.154,H=Y
+let f=(l,b)=>[X+l*sin(a),H+l*cos(a),b+z]
+face(f(u,-w),f(v,-w),f(v,w),f(u,w),[cos(a),sin(a),0],col,3)}
+for(let i=0;i<24;i++)plate(i*.067,(i+1)*.067,1.108,0,i%2?0x74777b:0x949da3)
+for(let s of [-1,1]){plate(0,1.612,.047,0,orange,s*1.153)
+box(4.119,.5+Y*.48,s*.89,.072,Math.abs(1-Y)+.08,.08,black)}
+}
+function drawBuffer(arr){g.bufferData(g.ARRAY_BUFFER,arr,g.DYNAMIC_DRAW);g.drawArrays(g.TRIANGLES,0,arr.length/12)}
+g.enable(g.DEPTH_TEST);g.enable(g.BLEND);g.blendFunc(g.SRC_ALPHA,g.ONE_MINUS_SRC_ALPHA)
+return function render(p,type,mobile,quality){
+let w=canvas.clientWidth,h=canvas.clientHeight
+let ratio=quality?Math.min(3840/w,2160/h):Math.min(devicePixelRatio||1,3840/w,2160/h)
+let W=Math.round(w*ratio),H=Math.round(h*ratio)
+if(W!==canvas.width||H!==canvas.height){canvas.width=W;canvas.height=H}
+g.viewport(0,0,W,H);g.clear(g.COLOR_BUFFER_BIT|g.DEPTH_BUFFER_BIT)
+let a=.81-1.715*ease(p)-.568*ease(p-1)+1.42*ease((p-2.26)/.74),b=.14+.18*ease(p)-.16*ease(p-1)+.07*ease(p-2)
+let scale=(mobile?Math.min(w*.102,h*.157):Math.min(w*.068,h*.127))*(1-.096*ease(p)+.23*ease(p-1)-.39*ease(p-2))
+let cx=3.5*ease(p-1)-3.5*ease(p-2)
+g.uniform4f(un('orbit'),cos(a),sin(a),cos(b),sin(b));g.uniform4f(un('lens'),scale*30/w,scale*30/h,cx,1.76)
+g.uniform2f(un('off'),mobile?0:-.333-.046*ease(p)+.05*ease(p-1),(mobile?0:-.035)-(mobile?.22:.23)*ease(p-2))
+g.uniform1f(un('power'),1)
+face([-5,.01,-2.3],[5,.01,-2.3],[5,.01,2.3],[-5,.01,2.3],[0,1,0],black,9);drawBuffer(new Float32Array(verts));verts=[];g.clear(g.DEPTH_BUFFER_BIT)
+connect(staticBuf);g.drawArrays(g.TRIANGLES,0,fixed.length/12);connect(buffer);cargo(type);lift(p);drawBuffer(new Float32Array(verts));verts=[];if(a>.22){for(let s of [-1,1]){let z=.865*s;face([-4.17,1.9,z-.95],[-4.17,1.9,z+.95],[-4.17,.64,z+.95],[-4.17,.64,z-.95],[-1,0,0],white,10)}drawBuffer(new Float32Array(verts));verts=[]}
+}
+}
+
+const $=q=>document.querySelector(q),all=q=>[...document.querySelectorAll(q)]
+let draw,phase=0,type=0,idx=-1,queued=false,stillTimer,previous=-1
+const media=matchMedia('(max-width:760px),(max-aspect-ratio:1/1)'),reduce=matchMedia('(prefers-reduced-motion:reduce)')
+const lengthPx=()=>$('main').offsetHeight-$('#stage').offsetHeight
+const jump=n=>scrollTo({top:Math.min(4,Math.max(0,n))*lengthPx()/3,behavior:reduce.matches?'instant':'smooth'})
+function update(quality=false){
+queued=false;phase=Math.min(3,Math.max(0,scrollY*3/lengthPx()));let next=Math.round(phase)
+if(idx!==next){
+idx=next;all('.panel').forEach((el,i)=>{el.classList.toggle('live',i===idx);el.inert=idx!==i})
+$('.step b').textContent='0'+(idx+1)+' / 04';$('.step span').textContent=['יוצאים לדרך','המשאית','המטען','המסלול'][idx]
+$('.next').innerHTML=(idx===3?'יצירת קשר':'גללו להמשך')+' <span>↓</span>';$('.buttons button').disabled=!idx
+$('#detail').textContent=['ISUZU   /   N SERIES','06 M   /   BOX TRUCK','YASO   /   CARGO','ROUTE   /   EXAMPLE'][idx]
+$('#stage').classList.toggle('last',idx===3)
+}
+$('.track').style.width=(25+phase*25)+'%'
+$('.ghost').style.opacity=Math.max(0,1-phase*.81)
+if(draw){try{draw(reduce.matches?idx:phase,type,media.matches,quality);$('#fallback').hidden=true}catch(err){draw=null;$('#fallback').hidden=false;$('#model').hidden=true}}
+if(!draw)$('#fallback').src=[ 'city2.jpg','p12.jpg',['n3.jpg','p14.jpg','p8.jpg'][type],'p4.jpg'][idx]
+}
+function schedule(){if(!queued){queued=true;requestAnimationFrame(()=>update())}}
+try{draw=engine()}catch(e){console.warn(e)}
+addEventListener('resize',schedule);addEventListener('scroll',schedule,{passive:true})
+all('[data-jump]').forEach(a=>a.onclick=()=>jump(+a.dataset.jump))
+$('.next').onclick=()=>jump(idx+1);all('.buttons button').forEach((a,i)=>a.onclick=()=>jump(idx+(i?1:-1)))
+all('.switch button').forEach((b,i)=>b.onclick=()=>{type=i;all('.switch button').forEach((a,j)=>a.classList.toggle('chosen',j===i));$('.switch+.actions button').textContent=['הצעה למשטחים','הצעה לדירה','הצעה למשרד'][i];$('#loadText').textContent=['נתאם משקל, כמות ואפשרויות פריקה.','נבדוק גישה, עטיפה ופירוק רהיטים.','נתאם עמדות עבודה ושעות גישה למשרד.'][i];update()})
+const kind=$('#kind'),form=$('form')
+kind.onchange=()=>{$('#fields').textContent=['מספר חדרים, קומה ומעלית','מספר עמדות וציוד','מספר משטחים ומשקל כולל','נקודות חלוקה ותדירות'][kind.selectedIndex];form.elements.info.value=''}
+all('[data-quote]').forEach(a=>a.onclick=()=>{kind.selectedIndex=idx===3?3:idx===2?[2,0,1][type]:idx===1?2:0;kind.onchange();$('#request').showModal()})
+$('[data-close]').onclick=()=>$('#request').close()
+form.onsubmit=e=>{e.preventDefault();let f=new FormData(form);window.open('https://wa.me/972544240049?text='+encodeURIComponent(['היי נתי, אשמח להצעה עבור '+kind.value,'איסוף: '+f.get('from'),'יעד: '+f.get('to'),$('#fields').textContent+': '+f.get('info'),f.get('date')].filter(Boolean).join('\n')),'_blank','noopener')}
+update()
+</script></body></html>
